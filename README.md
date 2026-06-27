@@ -1,21 +1,20 @@
-# VABOS Optimized Website
+# VABOS Cinematic Optimized Website
 
-This is a smoother, mobile-first, Docker-ready version of the VABOS website.
+This version keeps the futuristic feel, animations, 3D-style objects, AI bot, animated tech background, and motion — but it is optimized for mobile, tablet, and PC.
 
-## What was optimized
+## What changed
 
-- Removed heavy Three.js CDN background.
-- Removed expensive animated particle canvas.
-- Removed mouse-following glow for smoother mobile experience.
-- Reduced heavy blur and infinite animations.
-- Added mobile navigation.
-- Added responsive layouts for phones, tablets, and PCs.
-- Uses system fonts, so there are no font downloads.
-- Keeps futuristic blue, sky blue, white, and VRIDDHI purple theme.
+- Restored cinematic futuristic hero.
+- Added CSS 3D AI bot, holographic disk, orbiting business cards, animated grid, and neural particle background.
+- Removed heavy external libraries like Three.js.
+- Uses lightweight canvas particles with adaptive particle count and lower FPS on mobile.
+- Uses CSS-only 3D objects and animations.
+- Mobile navigation included.
+- Docker + Nginx deployment included.
 
-## Run locally without Docker
+## Run locally
 
-Open `index.html` directly in a browser.
+Open `index.html` directly.
 
 ## Run with Docker Compose
 
@@ -36,15 +35,9 @@ docker build -t vabos-website .
 docker run -d --name vabos-website -p 8080:80 vabos-website
 ```
 
-Open:
-
-```text
-http://localhost:8080
-```
-
 ## Deploy to VPS
 
-Upload this folder to your VPS and run:
+Upload the folder or ZIP, then run:
 
 ```bash
 docker compose up -d --build

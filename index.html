@@ -5,284 +5,294 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <title>VABOS – Vriddhi AI Business Operating System</title>
-  <meta name="description" content="VABOS – Vriddhi AI Business Operating System. An AI-powered business operating system for SMBs." />
+  <meta name="description" content="VABOS – Vriddhi AI Business Operating System. A futuristic AI-powered business operating system for SMBs." />
   <meta name="theme-color" content="#ffffff" />
 
   <link rel="stylesheet" href="./styles.css" />
 </head>
 
 <body>
-  <div class="page-bg" aria-hidden="true">
-    <span class="glow glow-one"></span>
-    <span class="glow glow-two"></span>
-    <span class="glow glow-three"></span>
+  <canvas id="neuralCanvas" aria-hidden="true"></canvas>
+
+  <div class="bg-stage" aria-hidden="true">
+    <div class="light-orb orb-a"></div>
+    <div class="light-orb orb-b"></div>
+    <div class="light-orb orb-c"></div>
+    <div class="grid-plane"></div>
   </div>
 
-  <header class="site-header">
-    <a class="brand" href="#home" aria-label="VABOS Home">
-      <span class="brand-mark">V</span>
-      <span class="brand-text">
+  <header class="topbar">
+    <a href="#home" class="brand" aria-label="VABOS home">
+      <span class="brand-symbol">V</span>
+      <span class="brand-copy">
         <strong>VABOS</strong>
         <small><b>Vriddhi</b> AI Business OS</small>
       </span>
     </a>
 
-    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
 
-    <nav class="site-nav" id="siteNav">
+    <nav class="nav" id="nav">
       <a href="#vision">Vision</a>
       <a href="#ecosystem">Ecosystem</a>
-      <a href="#ai">AI Core</a>
-      <a href="#roadmap">Roadmap</a>
-      <a href="#contact" class="nav-demo">Contact</a>
+      <a href="#intelligence">AI Core</a>
+      <a href="#architecture">Architecture</a>
+      <a href="#contact" class="nav-pill">Contact</a>
     </nav>
   </header>
 
   <main>
-    <section class="hero section-pad" id="home">
-      <div class="container hero-grid">
+    <section class="hero" id="home">
+      <div class="container hero-layout">
         <div class="hero-copy reveal">
-          <p class="eyebrow"><span></span> Building India’s AI Business Operating System</p>
-
-          <h1>
-            One intelligent OS for
-            <em>modern businesses.</em>
-          </h1>
-
-          <p class="hero-text">
-            VABOS — Vriddhi AI Business Operating System is an AI-first ecosystem for SMBs.
-            It starts with VRIDDHI AI Billing and grows into a connected layer for staff,
-            inventory, payments, analytics, vendor discovery, customer growth, and automation.
+          <p class="eyebrow">
+            <span class="live-dot"></span>
+            Futuristic AI Business Operating System
           </p>
 
-          <div class="hero-actions">
-            <a href="#ecosystem" class="btn btn-primary">Explore VABOS</a>
-            <a href="#vision" class="btn btn-secondary">Founder Vision</a>
+          <h1>
+            Business software is evolving into
+            <span>an intelligent OS.</span>
+          </h1>
+
+          <p class="hero-lead">
+            VABOS — Vriddhi AI Business Operating System is built to become the central
+            AI layer for SMBs: billing, staff, inventory, payments, analytics, vendor discovery,
+            customer growth, and future autonomous business operations.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#ecosystem" class="btn primary">Enter VABOS</a>
+            <a href="#intelligence" class="btn secondary">See AI Core</a>
           </div>
 
-          <div class="metric-row">
+          <div class="signal-strip">
             <div>
+              <small>Mode</small>
               <strong>AI-first</strong>
-              <span>Business workflows</span>
             </div>
             <div>
-              <strong>Voice-led</strong>
-              <span>Natural commands</span>
+              <small>Layer</small>
+              <strong>Business OS</strong>
             </div>
             <div>
-              <strong>SMB OS</strong>
-              <span>Connected ecosystem</span>
+              <small>Mission</small>
+              <strong>SMB Growth</strong>
             </div>
           </div>
         </div>
 
-        <div class="hero-stage reveal" aria-label="VABOS AI visualization">
-          <div class="device-card main-card">
-            <div class="card-top">
-              <span></span><span></span><span></span>
-              <b>vabos.ai</b>
-            </div>
+        <div class="hero-world reveal" id="heroWorld">
+          <div class="holo-disk">
+            <span class="ring ring-1"></span>
+            <span class="ring ring-2"></span>
+            <span class="ring ring-3"></span>
+            <span class="ring ring-4"></span>
 
-            <div class="assistant-face">
-              <div class="bot">
+            <div class="center-core">
+              <div class="ai-bot">
+                <div class="antenna"></div>
                 <div class="bot-head">
                   <i></i><i></i>
                 </div>
-                <div class="bot-body"></div>
+                <div class="bot-neck"></div>
+                <div class="bot-body">
+                  <span></span><span></span><span></span>
+                </div>
               </div>
             </div>
 
-            <div class="command-card">
-              <small>Owner asks</small>
-              <p>“Aaj business ka performance kaisa hai?”</p>
+            <div class="orbit-card card-one">
+              <small>VRIDDHI</small>
+              <b>Voice + AI Billing</b>
+              <p>Natural business actions</p>
             </div>
 
-            <div class="insight-list">
-              <div><span></span> Sales intelligence active</div>
-              <div><span></span> Inventory signals connected</div>
-              <div><span></span> Growth actions ready</div>
+            <div class="orbit-card card-two">
+              <small>Growth Engine</small>
+              <b>AI Recommendations</b>
+              <p>Data into decisions</p>
             </div>
-          </div>
 
-          <div class="mini-card mini-one">
-            <small>Vriddhi Engine</small>
-            <b>Growth recommendations</b>
-          </div>
+            <div class="orbit-card card-three">
+              <small>Live Layer</small>
+              <b>Sync Everything</b>
+              <p>Staff • Stock • Sales</p>
+            </div>
 
-          <div class="mini-card mini-two">
-            <small>Live Layer</small>
-            <b>Billing + stock sync</b>
+            <div class="orbit-card card-four">
+              <small>Business Brain</small>
+              <b>Ask Anything</b>
+              <p>Simple answers</p>
+            </div>
           </div>
         </div>
       </div>
+
+      <div class="hero-bottom-line">
+        <span></span>
+        <p>Built by Yatish Yagyawalk Sharma for the next generation of Indian businesses.</p>
+      </div>
     </section>
 
-    <section class="section-pad" id="vision">
-      <div class="container">
-        <div class="section-title reveal">
+    <section class="section vision-section" id="vision">
+      <div class="container two-col">
+        <div class="section-copy reveal">
           <p class="tag">Founder Vision</p>
-          <h2>Not another billing app. A new business category.</h2>
+          <h2>Not another billing app. A new category.</h2>
           <p>
-            VABOS is being built as the central operating layer for Indian businesses —
-            simple enough for every shopkeeper, powerful enough to become a complete AI business ecosystem.
+            VABOS is not designed as a small utility. It is designed as the operating layer
+            where every important business signal connects with AI and turns into action.
           </p>
         </div>
 
-        <article class="vision-box reveal">
+        <div class="vision-card reveal">
+          <div class="quote-icon">“</div>
           <h3>Har business ka apna AI Operating System.</h3>
           <p>
-            The mission is to help business owners run daily operations, understand performance,
-            identify growth opportunities, and make smarter decisions through voice, automation,
-            business intelligence, and connected tools.
+            A future where a business owner can speak naturally, understand sales,
+            detect profit leaks, discover better suppliers, manage operations, and grow —
+            without depending on disconnected tools.
           </p>
-          <strong>Built by Yatish Yagyawalk Sharma</strong>
-        </article>
+        </div>
       </div>
     </section>
 
-    <section class="section-pad" id="ecosystem">
+    <section class="section ecosystem-section" id="ecosystem">
       <div class="container">
-        <div class="section-title reveal">
-          <p class="tag">VABOS Ecosystem</p>
-          <h2>One platform. Multiple business powers.</h2>
+        <div class="section-head reveal">
+          <p class="tag">Ecosystem</p>
+          <h2>One connected business universe.</h2>
           <p>
-            Every module is designed to connect with the same business brain, so owners do not use scattered tools.
-            They use one intelligent operating system.
+            Every module is part of the same intelligent operating system, not separate boring software.
           </p>
         </div>
 
-        <div class="module-grid">
-          <article class="module reveal">
+        <div class="module-orbit">
+          <article class="module-card reveal">
             <span>01</span>
             <h3>VRIDDHI AI Billing</h3>
-            <p>AI-assisted billing and business workflow foundation for real SMB operations.</p>
+            <p>Voice-first billing and business action foundation for real SMB workflows.</p>
           </article>
 
-          <article class="module reveal">
+          <article class="module-card reveal">
             <span>02</span>
             <h3>Business Intelligence</h3>
-            <p>Understand sales, profit, inventory, customer flow, and operational signals in simple language.</p>
+            <p>Sales, profit, inventory, customer signals, and practical AI answers.</p>
           </article>
 
-          <article class="module reveal">
+          <article class="module-card reveal">
             <span>03</span>
             <h3>Staff & Operations</h3>
-            <p>Role-based workflows, attendance, permissions, accountability, and team execution.</p>
+            <p>Permissions, attendance, role workflows, accountability, and execution.</p>
           </article>
 
-          <article class="module reveal">
+          <article class="module-card reveal">
             <span>04</span>
-            <h3>Inventory Layer</h3>
-            <p>Live stock tracking, product movement, low-stock intelligence, and purchase planning.</p>
+            <h3>Inventory Brain</h3>
+            <p>Live stock, movement, low-stock signals, purchase planning, and alerts.</p>
           </article>
 
-          <article class="module reveal">
+          <article class="module-card reveal">
             <span>05</span>
             <h3>Vendor Discovery</h3>
-            <p>AI-powered supplier suggestions based on price, delivery, quality, and business needs.</p>
+            <p>AI recommends suppliers by price, quality, delivery, and business need.</p>
           </article>
 
-          <article class="module reveal">
+          <article class="module-card reveal">
             <span>06</span>
-            <h3>Digital Growth</h3>
-            <p>Websites, QR ordering, customer engagement, promotions, and future digital storefronts.</p>
+            <h3>Customer Growth</h3>
+            <p>Websites, QR ordering, campaigns, customer engagement, and digital storefronts.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section-pad ai-section" id="ai">
-      <div class="container ai-grid">
-        <div class="section-title left reveal">
-          <p class="tag">AI Core</p>
-          <h2>The intelligence layer behind every business action.</h2>
-          <p>
-            VABOS is built for a future where owners do not struggle with complicated dashboards.
-            They ask, command, review, and grow.
-          </p>
-        </div>
-
-        <div class="terminal reveal">
+    <section class="section intelligence-section" id="intelligence">
+      <div class="container intelligence-layout">
+        <div class="terminal-3d reveal">
           <div class="terminal-top">
             <span></span><span></span><span></span>
-            <b>vabos.ai/core</b>
+            <strong>vabos.ai/core</strong>
           </div>
+
           <div class="terminal-body">
-            <p><b>owner:</b> Aaj sale aur profit ka status batao.</p>
-            <p><b>VABOS:</b> Sales, stock, margin, staff activity, and growth signals are being analyzed.</p>
-            <p><b>result:</b> Business intelligence ready.</p>
-            <p><b>action:</b> Pricing, vendor, and inventory suggestions prepared.</p>
+            <p><em>owner:</em> “Aaj business ka performance kaisa hai?”</p>
+            <p><em>VABOS:</em> Reading billing, inventory, staff activity, customer flow and margin patterns...</p>
+            <p><em>insight:</em> High sales detected, but profit leakage exists in low-margin items.</p>
+            <p><em>action:</em> Recommend pricing correction, vendor comparison and stock planning.</p>
+            <p class="typing">System status: <span id="typingText"></span><b>|</b></p>
+          </div>
+        </div>
+
+        <div class="section-copy reveal">
+          <p class="tag">AI Core</p>
+          <h2>The intelligence layer behind every decision.</h2>
+          <p>
+            VABOS turns business data into voice answers, recommendations, automation,
+            alerts, and decisions. It is built to feel like the business has its own AI brain.
+          </p>
+          <div class="ai-badges">
+            <span>Voice</span>
+            <span>Analytics</span>
+            <span>Automation</span>
+            <span>Recommendations</span>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section-pad" id="roadmap">
+    <section class="section architecture-section" id="architecture">
       <div class="container">
-        <div class="section-title reveal">
-          <p class="tag">Roadmap</p>
-          <h2>From product MVP to full business operating intelligence.</h2>
+        <div class="section-head reveal">
+          <p class="tag">Architecture</p>
+          <h2>Built like an operating system.</h2>
         </div>
 
-        <div class="roadmap">
-          <div class="step reveal">
-            <span>01</span>
-            <div>
-              <h3>AI Billing Foundation</h3>
-              <p>Build the strongest business workflow base for daily SMB use.</p>
-            </div>
+        <div class="architecture-grid">
+          <div class="arch-node reveal">
+            <span>Input</span>
+            <h3>Voice • App • Staff • Web</h3>
           </div>
-
-          <div class="step reveal">
-            <span>02</span>
-            <div>
-              <h3>Assistant Layer</h3>
-              <p>Enable natural voice and chat-based business operations.</p>
-            </div>
+          <div class="arch-node reveal">
+            <span>Core</span>
+            <h3>Business Brain + Rules</h3>
           </div>
-
-          <div class="step reveal">
-            <span>03</span>
-            <div>
-              <h3>Analytics Engine</h3>
-              <p>Turn business data into practical answers and growth decisions.</p>
-            </div>
+          <div class="arch-node reveal">
+            <span>Data</span>
+            <h3>Billing • Stock • Customers</h3>
           </div>
-
-          <div class="step reveal">
-            <span>04</span>
-            <div>
-              <h3>Complete Ecosystem</h3>
-              <p>Connect staff, stock, suppliers, payments, customers, and automation.</p>
-            </div>
+          <div class="arch-node reveal">
+            <span>Output</span>
+            <h3>Decisions • Automation • Growth</h3>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section-pad" id="contact">
+    <section class="section contact-section" id="contact">
       <div class="container">
-        <div class="cta reveal">
+        <div class="cta-panel reveal">
           <p class="tag">Future-ready business infrastructure</p>
           <h2>VABOS is being built for the next generation of SMBs.</h2>
           <p>
-            A futuristic operating system where every business has its own AI assistant,
+            A futuristic operating system where every business gets its own AI assistant,
             connected tools, smart decisions, and growth engine.
           </p>
 
-          <div class="hero-actions center">
-            <a class="btn btn-primary" href="mailto:yatishh.developer@gmail.com">Contact Founder</a>
-            <a class="btn btn-secondary" href="https://www.linkedin.com/in/yatish-sharma-044041381" target="_blank" rel="noreferrer">LinkedIn</a>
+          <div class="hero-buttons center">
+            <a class="btn primary" href="mailto:yatishh.developer@gmail.com">Contact Founder</a>
+            <a class="btn secondary" href="https://www.linkedin.com/in/yatish-sharma-044041381" target="_blank" rel="noreferrer">LinkedIn</a>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
+  <footer class="footer">
+    <div class="container footer-layout">
       <div>
         <strong>VABOS</strong>
         <span>Vriddhi AI Business Operating System</span>
